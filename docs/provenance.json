@@ -1,0 +1,77 @@
+{
+  "Project36_Comparative_DSP_Benchmark_FINAL.m": {
+    "original_sha256": "1e2b1cb5570dd6a40beadb04c6e2f0c36687505badcb1c917c8d59c29fc6d8ef",
+    "public_sha256": "54997f996587fc2d29e98f3d2c3beb9c082aca24605dd3579f4edabaeefc66a0",
+    "change": "Removed student registration number in comments/configuration/printed manifests, preserved function names and numerical code."
+  },
+  "Project36_Preflight_Validation_FINAL.m": {
+    "original_sha256": "b9eef386aa0a8abe921aa102f44bf847607d8c9943ae830dc2d494bb52959a42",
+    "public_sha256": "714ada36f0b50a678cc7e5f1d4f8d46f1e9c5a8260816839778f2912d960f5ba",
+    "change": "Removed student registration number in comments/configuration/printed manifests, preserved function names and numerical code."
+  },
+  "docs/figures/input-spectrum.webp": {
+    "source": "04_Input_Signal_Analysis.pdf",
+    "original_sha256": "cb55ebab1f4e446cb885522568ca80b239081030eafb933f92373fac505ca1b9",
+    "public_sha256": "87f79c86e602dd99c0e54789217660ccb6849ec2207ac14af452f7201c553515"
+  },
+  "docs/figures/transform-runtime.webp": {
+    "source": "05_DFT_vs_FFT_Runtime.pdf",
+    "original_sha256": "2130e1208e3d9dc7706df16436c943bdb3710a2679a0f04bda80b26a62aeb56b",
+    "public_sha256": "f981f161d84bf8c3552a26c973bc97dcbf36db15b2a6e1e69c0f8398a742a020"
+  },
+  "docs/figures/transform-operation-counts.webp": {
+    "source": "06_DFT_vs_FFT_Operation_Counts.pdf",
+    "original_sha256": "dd57dbb2815c5ea8c3ef43b8d727993f0cd665f4e78c197bc256dd2d7efb9628",
+    "public_sha256": "94ce8361356884ea6dc0d15157634e8cc8f227cf86e061b18cbd174342b3f505"
+  },
+  "docs/figures/filter-frequency-response.webp": {
+    "source": "07_FIR_vs_IIR_Frequency_Response.pdf",
+    "original_sha256": "31b002bb4ea8e187d7bbccd26240bdfe7d796a60a55c5e60c4496135ce40a15d",
+    "public_sha256": "757c96f64a94d125b6afca7dd84aa74ad29fdaa3c54b318f6267b69052b2da3a"
+  },
+  "docs/figures/filter-group-delay.webp": {
+    "source": "08_FIR_vs_IIR_Group_Delay.pdf",
+    "original_sha256": "ded493096e84123d1b1b8e22efe2ce65853e2105870492d3db80429016267211",
+    "public_sha256": "a7f7fc7a29d43a316788bf2934cee93fe8b2d847c57fb45515888b3b4ce2f226"
+  },
+  "docs/figures/filtered-waveforms.webp": {
+    "source": "09_Filtered_Waveform_Comparison.pdf",
+    "original_sha256": "8f85f83911698570f03d16c27508e7b12fb21442aa5e57e2d38f273112a4b058",
+    "public_sha256": "eac26b79acf39b4836226971935ab504108555a0fa3feca019be2ad5dc01dae7"
+  },
+  "docs/figures/filter-pole-zero.webp": {
+    "source": "10_Filter_Pole_Zero_Analysis.pdf",
+    "original_sha256": "aade778b752a80112fddb01917c46f6bbe90fb586c2e3d59f3e9fc2d0f591971",
+    "public_sha256": "04bc8e42c1c8ed369d56998e23e1664bfc42f5994a7b4b9d177e414e72bf2bd9"
+  },
+  "docs/figures/convolution-runtime.webp": {
+    "source": "11_Direct_vs_FFT_Convolution_Runtime.pdf",
+    "original_sha256": "55b662645d98260379cfc30c33b0addc290215323552e0529c345ab93471f723",
+    "public_sha256": "a66466258deb1bb7dbaa221ebaa8adeac4033f0d942d51beb49074dc03a1ffbb"
+  },
+  "docs/figures/linear-vs-circular.webp": {
+    "source": "12_Linear_vs_Circular_Convolution.pdf",
+    "original_sha256": "88fc41317b8f7ea5791e3eb5bb95e4d33cd17fd593fa5d4c1ae56bd87552a2b8",
+    "public_sha256": "11df330af3b434ded8c3c0e491f6de52bfb10138e98988ea478e643172e4a2ed"
+  },
+  "evidence/archived/Desired_Tone_Gains_TRANSCRIBED.csv": {
+    "source": "Desired_Tone_Gains_TRANSCRIBED.csv",
+    "claim": "A transcription of the archived screenshots, not a regenerated runtime export.",
+    "sha256": "94a20c01aa269078f59fedac782e787e0b999658ba87f38a984c6409c885795f"
+  },
+  "evidence/archived/FIR_IIR_Results_TRANSCRIBED.csv": {
+    "source": "FIR_IIR_Results_TRANSCRIBED.csv",
+    "claim": "A transcription of the archived screenshots, not a regenerated runtime export.",
+    "sha256": "e17afd969587cc075d4588bde9f3685f5e0a11403751ccdb56e92c50eb7ac8e5"
+  },
+  "evidence/archived/Refined_Convolution_Results_TRANSCRIBED.csv": {
+    "source": "Refined_Convolution_Results_TRANSCRIBED.csv",
+    "claim": "A transcription of the archived screenshots, not a regenerated runtime export.",
+    "sha256": "9fd1b3b54a6f160ebb69ad23dbfa5e5072ac2c3cf3c9dd039fb44edc74f2d691"
+  },
+  "evidence/archived/Refined_DFT_FFT_Results_TRANSCRIBED.csv": {
+    "source": "Refined_DFT_FFT_Results_TRANSCRIBED.csv",
+    "claim": "A transcription of the archived screenshots, not a regenerated runtime export.",
+    "sha256": "0e70289c8afd5be21142881a705544556351f6acf5a9bbfda29b1a126166b9f0"
+  }
+}
