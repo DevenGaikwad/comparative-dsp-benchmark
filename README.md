@@ -7,6 +7,8 @@ A controlled comparison of transform cost, low-pass filter behavior and linear c
 
 ## Experimental design
 
+[Academic project report (PDF)](docs/reports/comparative-dsp-benchmark-report.pdf). Public technical edition with the archived MATLAB method, figures, measurements and scope.
+
 The benchmark uses a two-second signal at 2 kHz with desired tones at 100, 250 and 400 Hz, an 800 Hz interferer and seeded Gaussian noise. Each comparison changes a defined part of the workload while retaining its published input and settings. [Original project architecture](docs/figures/architecture.webp) · [Configuration and method](docs/reproduction.md)
 
 | Comparison | Method | Main evidence |
