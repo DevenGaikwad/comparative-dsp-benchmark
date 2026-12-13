@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="554" viewBox="0 0 1200 554" role="img" aria-labelledby="title desc">
+<title id="title">Project 36 experiment map</title><desc id="desc">Three controlled comparisons study transform cost, low-pass response, and direct versus zero-padded FFT linear convolution. Each branch lists its input or result evidence.</desc>
+<rect width="1200" height="554" fill="#FFFFFF"/>
+<text x="56" y="64" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#203447" text-anchor="start">Comparative DSP benchmark</text>
+<text x="56" y="100" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#3F566A" text-anchor="start">MATLAB Project 36 · three comparison paths</text>
+<rect x="300" y="142" width="600" height="86" rx="10" fill="#EDF6FB" stroke="#8AA2B3" stroke-width="2"/>
+<text x="600.0" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Controlled inputs and parameters</text>
+<text x="600.0" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">Three desired tones, 800 Hz interference, seeded noise</text>
+<polyline points="600,228 600,262 227,262 227,302" fill="none" stroke="#3F566A" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="227,302 221.5,290.0 232.5,290.0" fill="#3F566A"/>
+<polyline points="600,228 600,302" fill="none" stroke="#3F566A" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="600,302 594.5,290.0 605.5,290.0" fill="#3F566A"/>
+<polyline points="600,228 600,262 974,262 974,302" fill="none" stroke="#3F566A" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="974,302 968.5,290.0 979.5,290.0" fill="#3F566A"/>
+<rect x="54" y="302" width="347" height="100" rx="10" fill="#EDF6FB" stroke="#8AA2B3" stroke-width="2"/>
+<text x="227.5" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Transform cost</text>
+<text x="227.5" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#203447" text-anchor="middle">DFT construction · DFT kernel · FFT</text>
+<text x="228" y="438" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#3F566A" text-anchor="middle">Runtime, operation counts, RMSE</text>
+<rect x="427" y="302" width="347" height="100" rx="10" fill="#EDF6F1" stroke="#8AA2B3" stroke-width="2"/>
+<text x="600.5" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Low-pass filtering</text>
+<text x="600.5" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#203447" text-anchor="middle">Hamming-window FIR · Butterworth IIR</text>
+<text x="601" y="438" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#3F566A" text-anchor="middle">Magnitude response, delay, poles</text>
+<rect x="801" y="302" width="347" height="100" rx="10" fill="#F9F2E5" stroke="#8AA2B3" stroke-width="2"/>
+<text x="974.5" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Linear convolution</text>
+<text x="974.5" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#203447" text-anchor="middle">Direct · zero-padded spectral product</text>
+<text x="975" y="438" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#3F566A" text-anchor="middle">Runtime, output agreement, padding</text>
+<text x="56" y="519" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="start">Reproduction records the transform and convolution lengths and the parameters behind each archived plot.</text>
+</svg>
